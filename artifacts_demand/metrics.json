@@ -1,0 +1,25 @@
+{
+  "daily": {
+    "MAE": 0.6926,
+    "RMSE": 1.9305,
+    "R2": 0.0619,
+    "WAPE_%": 175.35
+  },
+  "n_products": 1898,
+  "n_train_rows": 501072,
+  "train_end": "2024-10-18",
+  "test_start": "2024-10-19",
+  "forecast_method": "recursive daily forecast using only training history",
+  "weekly": {
+    "MAE": 2.7477,
+    "RMSE": 5.9211,
+    "R2": 0.2958,
+    "WAPE_%": 98.66
+  },
+  "monthly": {
+    "MAE": 9.1864,
+    "RMSE": 19.3643,
+    "R2": 0.39,
+    "WAPE_%": 75.98
+  }
+}

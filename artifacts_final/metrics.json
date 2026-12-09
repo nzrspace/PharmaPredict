@@ -1,0 +1,47 @@
+{
+  "baseline": {
+    "MAE": 1.1714604374280944,
+    "RMSE": 3.6409778334661693,
+    "R2": 0.18199945859033484,
+    "MAPE_%": 65.82529781349604
+  },
+  "tuned": {
+    "MAE": 1.1764553520484873,
+    "RMSE": 3.6323781277890563,
+    "R2": 0.18585900219404095,
+    "MAPE_%": 66.77822228542848
+  },
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "min_samples_split": 10,
+    "n_estimators": 300
+  },
+  "cv_rmse": 3.703611134603615,
+  "n_train": 190344,
+  "n_test": 48156,
+  "train_end": "2024-10-19",
+  "test_start": "2024-10-20",
+  "period_metrics": {
+    "Daily": {
+      "MAE": 136.88901539923842,
+      "RMSE": 161.0719891930222,
+      "R2": -0.3565431432364188,
+      "MAPE_%": 10.655343575342496
+    },
+    "Weekly": {
+      "MAE": 659.8703917989227,
+      "RMSE": 768.811455213895,
+      "R2": 0.9252734620866355,
+      "MAPE_%": 10.234684914449312
+    },
+    "Monthly": {
+      "MAE": 2639.481567195691,
+      "RMSE": 2736.0404443461252,
+      "R2": 0.9444225964612408,
+      "MAPE_%": 8.873328544011514
+    }
+  },
+  "period_metrics_note": "Known historical test orders, not future forecasting validation",
+  "prediction_unit": "order_line"
+}

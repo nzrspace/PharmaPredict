@@ -1,0 +1,74 @@
+[
+  {
+    "candidate": 1,
+    "params": {
+      "n_estimators": 80,
+      "max_depth": 12,
+      "min_samples_leaf": 5,
+      "min_samples_split": 10,
+      "max_features": 0.8
+    },
+    "metrics": {
+      "daily": {
+        "MAE": 0.6695,
+        "RMSE": 1.9497,
+        "R2": 0.0922,
+        "WAPE_%": 156.97
+      },
+      "weekly": {
+        "MAE": 2.5586,
+        "RMSE": 5.7344,
+        "R2": 0.3998,
+        "WAPE_%": 85.45
+      }
+    }
+  },
+  {
+    "candidate": 2,
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 18,
+      "min_samples_leaf": 3,
+      "min_samples_split": 8,
+      "max_features": 0.8
+    },
+    "metrics": {
+      "daily": {
+        "MAE": 0.74,
+        "RMSE": 1.957,
+        "R2": 0.0854,
+        "WAPE_%": 173.5
+      },
+      "weekly": {
+        "MAE": 2.9101,
+        "RMSE": 5.7637,
+        "R2": 0.3937,
+        "WAPE_%": 97.19
+      }
+    }
+  },
+  {
+    "candidate": 3,
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 14,
+      "min_samples_leaf": 8,
+      "min_samples_split": 16,
+      "max_features": 0.8
+    },
+    "metrics": {
+      "daily": {
+        "MAE": 0.674,
+        "RMSE": 1.9551,
+        "R2": 0.0872,
+        "WAPE_%": 158.01
+      },
+      "weekly": {
+        "MAE": 2.5509,
+        "RMSE": 5.8795,
+        "R2": 0.3691,
+        "WAPE_%": 85.19
+      }
+    }
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "daily": {
+    "MAE": 0.683,
+    "RMSE": 1.992,
+    "R2": 0.0744,
+    "WAPE_%": 162.42
+  },
+  "weekly": {
+    "MAE": 2.6364,
+    "RMSE": 5.7624,
+    "R2": 0.3464,
+    "WAPE_%": 88.91
+  },
+  "monthly": {
+    "MAE": 8.4411,
+    "RMSE": 16.6658,
+    "R2": 0.5371,
+    "WAPE_%": 65.61
+  },
+  "n_products": 1667,
+  "n_train_rows": 440088,
+  "train_end": "2024-10-18",
+  "test_start": "2024-10-19",
+  "selected_params": {
+    "n_estimators": 80,
+    "max_depth": 12,
+    "min_samples_leaf": 5,
+    "min_samples_split": 10,
+    "max_features": 0.8
+  }
+}
