@@ -1268,7 +1268,7 @@ elif page == "💊 Products":
                 }
             )
 
-            fig_monthly.update_layout(
+            fig.update_layout(
                 font=dict(color="#FFFFFF"),
                 xaxis=dict(
                     tickfont=dict(color="#FFFFFF"),
@@ -1307,7 +1307,7 @@ elif page == "💊 Products":
                 }
             )
 
-            fig_monthly.update_layout(
+            fig.update_layout(
                 font=dict(color="#FFFFFF"),
                 xaxis=dict(
                     tickfont=dict(color="#FFFFFF"),
@@ -1353,7 +1353,7 @@ elif page == "💊 Products":
             autorange="reversed"
         )
 
-        fig_monthly.update_layout(
+        fig.update_layout(
                 font=dict(color="#FFFFFF"),
                 xaxis=dict(
                     tickfont=dict(color="#FFFFFF"),
@@ -1693,7 +1693,7 @@ elif page == "🧠 Model insights":
             marker_color="#19B8A0"
         )
 
-        fig_monthly.update_layout(
+        fig.update_layout(
             font=dict(color="#FFFFFF"),
             xaxis=dict(
                 tickfont=dict(color="#FFFFFF"),
@@ -1724,7 +1724,7 @@ elif page == "🧠 Model insights":
             marker_color=LEAF
         )
 
-        fig_monthly.update_layout(
+        fig.update_layout(
             font=dict(color="#FFFFFF"),
             xaxis=dict(
                 tickfont=dict(color="#FFFFFF"),
@@ -1768,7 +1768,7 @@ elif page == "🧠 Model insights":
         marker_color="#19B8A0"
     )
 
-    fig_monthly.update_layout(
+    fig.update_layout(
         font=dict(color="#FFFFFF"),
         xaxis=dict(
             tickfont=dict(color="#FFFFFF"),
