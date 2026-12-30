@@ -388,6 +388,26 @@ div[data-testid="stRadio"]
     .hero-title {{font-size:1.2rem;}}
     .hero-logo {{width:42px;height:42px;}}
 }}
+
+/* Upload CSV button */
+[data-testid="stFileUploader"] button {{
+    background-color: #12807C !important;
+    color: #FFFFFF !important;
+    border: 1px solid #12807C !important;
+    font-weight: 600 !important;
+}}
+
+/* Upload button text and icon */
+[data-testid="stFileUploader"] button * {{
+    color: #FFFFFF !important;
+}}
+
+/* Upload button hover */
+[data-testid="stFileUploader"] button:hover {{
+    background-color: #0B4F4A !important;
+    border-color: #0B4F4A !important;
+}}
+
 </style>
 """
 
@@ -1081,10 +1101,28 @@ if page == "📊 Overview":
             title="Drug and supply mix"
         )
 
+        fig = tidy(fig, 330, True)
+
+        fig.update_layout(
+            legend=dict(
+                font=dict(
+                    color="#FFFFFF",
+                    size=13
+                ),
+                orientation="h",
+                yanchor="bottom",
+                y=1.02,
+                xanchor="left",
+                x=0
+            ),
+            margin=dict(t=90, b=10, l=10, r=10)
+        )
+
         st.plotly_chart(
-            tidy(fig, 300, True),
+            fig,
             use_container_width=True
         )
+
 
     with c:
         forms = (
@@ -1114,7 +1152,6 @@ if page == "📊 Overview":
 # =====================================================
 # TAB 2: DEMAND TRENDS
 # =====================================================
-
 
 elif page == "📈 Demand trends":
 
@@ -1146,6 +1183,12 @@ elif page == "📈 Demand trends":
             .reset_index()
         )
 
+        # Exclude incomplete final week
+        if frequency == "Weekly":
+            trend = trend[
+                trend["addeddate"] <= f["addeddate"].max().normalize()
+            ]
+
         fig = px.line(
             trend,
             x="addeddate",
@@ -1174,13 +1217,18 @@ elif page == "📈 Demand trends":
             "use the Predict page."
         )
 
+        if frequency == "Weekly":
+            st.caption(
+                "Incomplete final weeks are excluded "
+                "to ensure consistent weekly comparisons."
+            )
+
     else:
 
         st.info(
             "Historical demand trends require "
             "actual Sales_Sheet values in the dataset."
         )
-
 # =====================================================
 # TAB 3: PRODUCTS
 # =====================================================
