@@ -1268,6 +1268,19 @@ elif page == "💊 Products":
                 }
             )
 
+            fig_monthly.update_layout(
+                font=dict(color="#FFFFFF"),
+                xaxis=dict(
+                    tickfont=dict(color="#FFFFFF"),
+                    title_font=dict(color="#FFFFFF")
+                 ),
+                 yaxis=dict(
+                     tickfont=dict(color="#FFFFFF"),
+                     title_font=dict(color="#FFFFFF")
+                ) ,
+                legend=dict(font=dict(color="#FFFFFF"))
+            )
+
             st.plotly_chart(
                 tidy(fig, 350),
                 use_container_width=True
@@ -1292,6 +1305,19 @@ elif page == "💊 Products":
                     "dosage_form": "Dosage form",
                     TARGET: "Units sold"
                 }
+            )
+
+            fig_monthly.update_layout(
+                font=dict(color="#FFFFFF"),
+                xaxis=dict(
+                    tickfont=dict(color="#FFFFFF"),
+                    title_font=dict(color="#FFFFFF")
+                ),
+                yaxis=dict(
+                    tickfont=dict(color="#FFFFFF"),
+                    title_font=dict(color="#FFFFFF")
+                ),
+                legend=dict(font=dict(color="#FFFFFF"))
             )
 
             st.plotly_chart(
@@ -1325,6 +1351,19 @@ elif page == "💊 Products":
 
         fig.update_yaxes(
             autorange="reversed"
+        )
+
+        fig_monthly.update_layout(
+                font=dict(color="#FFFFFF"),
+                xaxis=dict(
+                    tickfont=dict(color="#FFFFFF"),
+                    title_font=dict(color="#FFFFFF")
+                ),
+                yaxis=dict(
+                    tickfont=dict(color="#FFFFFF"),
+                    title_font=dict(color="#FFFFFF")
+                ),
+                    legend=dict(font=dict(color="#FFFFFF"))
         )
 
         st.plotly_chart(
@@ -1654,6 +1693,19 @@ elif page == "🧠 Model insights":
             marker_color="#19B8A0"
         )
 
+        fig_monthly.update_layout(
+            font=dict(color="#FFFFFF"),
+            xaxis=dict(
+                tickfont=dict(color="#FFFFFF"),
+                title_font=dict(color="#FFFFFF")
+            ),
+            yaxis=dict(
+                tickfont=dict(color="#FFFFFF"),
+                title_font=dict(color="#FFFFFF")
+            ),
+            legend=dict(font=dict(color="#FFFFFF"))
+        )
+
         st.plotly_chart(
             tidy(fig, 350),
             use_container_width=True
@@ -1670,6 +1722,19 @@ elif page == "🧠 Model insights":
 
         fig.update_traces(
             marker_color=LEAF
+        )
+
+        fig_monthly.update_layout(
+            font=dict(color="#FFFFFF"),
+            xaxis=dict(
+                tickfont=dict(color="#FFFFFF"),
+                title_font=dict(color="#FFFFFF")
+            ),
+            yaxis=dict(
+                tickfont=dict(color="#FFFFFF"),
+                title_font=dict(color="#FFFFFF")
+            ),
+            legend=dict(font=dict(color="#FFFFFF"))
         )
 
         st.plotly_chart(
@@ -1701,6 +1766,19 @@ elif page == "🧠 Model insights":
 
     fig.update_traces(
         marker_color="#19B8A0"
+    )
+
+    fig_monthly.update_layout(
+        font=dict(color="#FFFFFF"),
+        xaxis=dict(
+            tickfont=dict(color="#FFFFFF"),
+            title_font=dict(color="#FFFFFF")
+        ),
+        yaxis=dict(
+            tickfont=dict(color="#FFFFFF"),
+            title_font=dict(color="#FFFFFF")
+        ),
+        legend=dict(font=dict(color="#FFFFFF"))
     )
 
     st.plotly_chart(
